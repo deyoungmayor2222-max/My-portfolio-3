@@ -1,0 +1,66 @@
+*{margin: 0px;
+padding: 5px;
+box-sizing: border-box;
+}
+.navlink{
+  display: flex;
+justify-content: space-between;
+align-items: center;
+padding-right: 200px;
+
+}
+      img {
+        border-radius: 20px;
+        border-color: yellow;
+        border-width: 2px;
+        border-style: solid;
+      }
+      header {
+        background-color: orangered;
+      }
+      section {
+        background-color: rgba(185, 84, 109, 0.925);
+      }
+      h1 {
+        color: yellow;
+      }
+      h2 {
+        color: yellowgreen;
+      }
+      p {
+        color: rgb(0, 255, 0);
+      }
+      a {
+        color: white;
+      }
+      footer {
+        background-color: red;
+      }
+      nav {
+        background-color: black;
+      }
+      form {
+        background-color: blue;
+      }
+      button {
+        background-color: yellow;
+      }
+div{
+  background-color: red;
+}
+
+@media screen and (max-width: 760px) and (min-width: 430px){
+  body{
+    background-color: blue;
+    background-image: none;
+  }
+}
+
+@media screen and (max-width: 429px) {
+  body{
+    background-color: gray;
+  }
+  h1{
+    font-size: 20px;
+  }
+}
